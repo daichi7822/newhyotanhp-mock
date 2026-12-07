@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シュバル・ドゥ・ヒョータン concept</title>
+  <link rel="icon" href="./img/favicon.png" type="image/png">
+  <!-- jqueryの読み込み -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/main.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/BgSwitcher.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- css -->
+  <link rel="stylesheet" href="./css/concept.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/footer.css">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <div class="wrapper"> 
+    <div class="wrapper-img"></div>
+    <section class="header">
+      <div class="nav-var">
+        <a href="https://www.tablecheck.com/shops/cdhyotan-tokyo/reserve"><img src="./img/reserv_logo.png" class="logo"></a>
+        <button type="button" class="js-btn btn" id="btn">
+          <span class="btn-line"></span>
+        </button>
+        <a class="en" href="en-concept.html">English</a>
+      </div>
+      <nav class="navigation">
+        <ul>
+          <li><a href="./index.html">home</a></li>
+          <li><a href="./concept.html">concept</a></li>
+          <li><a href="./about.html">artisan</a></li>
+          <li><a href="./chef.html">chef</a></li>
+          <li><a href="./menu.html">menu</a></li>
+          <li><a href="./info.html">info</a></li>
+        </ul>
+      </nav>
+    </section>
+    
+    <section class="main left">
+      <p>Chef's Table<br>
+        Isumi's 72 Microseasons</p>
+      <p>黒潮と親潮が交わる漁師町であり、温暖な気候、<br>
+        肥沃な耕地に恵まれた千葉県いすみ市。<br>
+        山の栄養が海を豊かにし、海の恵みが里の<br>
+        作物を育み、里に暮らす私たちの糧となる。</p>
+      <p>Cheval de Hyotanはいすみ市を中心とした<br>
+        房総半島の豊かな風土、生産者の想い、<br>
+        細やかな季節の移り変わりを分かち合う場所です。<br>
+        シェフの厨房にお客様をお招きして、<br>
+        七十二候を感じながら、一緒に「食」の<br>
+        体験をしていただきます。</p>
+      <div class="space"></div>
+      <p>藍シェフより</p>
+      <p>自然と共にあることを大切に、<br>
+        里山海の恵みを分かち合うために<br>
+        農家さんや漁師さんから私たち料理人、<br>
+        お客様へとリレーしていく”食べもの”<br>
+        少しでも美味しく、そして風土や歴史、<br>
+        文化まで伝わるようバトンをつないでいきたい</p>
+    </section>
+    
+    <section class="footer">
+      <p>Copyright (C) Cheval de Hyotan ALL rights reserved.</p>
+      <div class="icons">
+        <a href="https://www.facebook.com/ChevalDeHyotan/"><img src="./img/icon_1.png" alt=""></a>
+        <a href="https://www.instagram.com/cheval_de_hyotan/?next=%2F"><img src="./img/icon_2.png" alt=""></a>
+      </div>
+    </section>
+  </div>
+</html>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>

@@ -1,0 +1,128 @@
+.header {
+  position: fixed;
+  width: 100vw;
+  height: 50px;
+  z-index: 2;
+}
+.header .logo {
+  width: 60px;
+  position: absolute;
+  top: 11%;
+  right: 70px;
+}
+.header .navigation {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  background-color: #000;
+  transition: 0.2s;
+  z-index: 3;
+}
+.header .btn:focus {
+  box-shadow: none;
+}
+.header .nav-var {
+  position: relative;
+  background-color: transparent;
+  height: 70px;
+  z-index: 4;
+}
+.header .nav-var .jp, .header .nav-var .en {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 3px 5px;
+  float: right;
+  margin-right: 137px;
+  margin-top: 22px;
+}
+.header .nav-var .en {
+  margin-right: 132px;
+}
+.header #btn {
+  position: absolute;
+  display: block;
+  top: 10%;
+  right: 40px;
+  transform: translateX(50%);
+  width: 40px;
+  height: 50px;
+  padding: 0;
+  border-radius: 0;
+  transition: 0s;
+}
+.header .btn-line {
+  display: block;
+  position: relative;
+  width: 40px;
+  height: 4px;
+  margin: 0 auto;
+  background-color: #fff;
+  transition: 0.2s;
+  opacity: 0.8;
+}
+.header .btn-line::before, .header .btn-line::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  transition: 0.5s;
+}
+.header .btn-line::before {
+  transform: translateY(12px);
+}
+.header .btn-line::after {
+  transform: translateY(-12px);
+}
+.header .navigation.open {
+  top: 0;
+  right: 0;
+  overflow: hidden;
+}
+.header .btn-line.open {
+  background-color: transparent;
+}
+.header .btn-line.open::before, .header .btn-line.open::after {
+  content: "";
+  background-color: #fff;
+  opacity: 0.8;
+  transition: 0.2s;
+}
+.header .btn-line.open::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+.header .btn-line.open::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+.header .navigation ul {
+  text-align: center;
+  list-style: none;
+  padding: 70px 0 0 0;
+}
+.header .navigation ul a {
+  text-decoration: none;
+  color: #fff;
+}
+.header .navigation ul li {
+  margin: 30px 0;
+  font-size: 24px;
+}
+.header .navigation ul li:last-child {
+  margin-bottom: 10px;
+}
+.header .navigation ul p {
+  color: #fff;
+  font-size: 14px;
+}
+.header .navigation ul p a {
+  color: #fff;
+}/*# sourceMappingURL=header.css.map */

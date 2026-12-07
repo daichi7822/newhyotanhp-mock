@@ -1,0 +1,126 @@
+@charset "UTF-8";
+body {
+  font-family: "ＭＳ Ｐ明朝", "MS PMincho", "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", "HG明朝E";
+}
+
+.wrapper-img {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.menu-img {
+  background-position: 50%;
+}
+
+.main {
+  z-index: 1;
+  color: #fff;
+  padding: 80px 20px 40px;
+  padding-top: 120px;
+  min-height: 100vh;
+  width: 50%;
+  font-size: 12px;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.main .logo {
+  width: 90px;
+  position: absolute;
+  top: 50%;
+  right: 12%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+.main a {
+  word-break: break-all;
+}
+.main p:last-child {
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+.main .title {
+  display: flex;
+  padding: 80px 0 20px;
+}
+.main .title img {
+  width: 90px;
+  height: 16px;
+}
+.main .title .inst {
+  display: inherit;
+  font-size: 10px;
+  border-bottom: 1px rgba(255, 255, 255, 0.4) solid;
+  align-items: center;
+}
+.main .title .inst img {
+  width: 10px;
+  height: 10px;
+}
+.main .title .inst a {
+  color: #fff;
+  text-decoration: none;
+}
+.main .title .inst p {
+  width: 50px;
+  padding-bottom: 0;
+  margin: 0 4px;
+}
+
+.left {
+  margin-right: 49vw;
+}
+
+.space {
+  display: block;
+  height: 50px;
+}
+
+.right {
+  margin-left: 49vw;
+}
+
+iframe {
+  width: 154px;
+  height: 160px;
+}
+
+@media screen and (min-width: 1000px) {
+  .main {
+    padding: 120px auto 80px auto;
+  }
+  .main p {
+    width: 300px;
+    margin: 20px auto;
+  }
+  .main .title {
+    width: 300px;
+    margin: 20px auto;
+  }
+  .main .title img {
+    width: 200px;
+    height: 40px;
+  }
+  .main .title .inst {
+    font-size: 18px;
+    border-bottom: 2px rgba(255, 255, 255, 0.4) solid;
+  }
+  .main .title .inst img {
+    width: 20px;
+    height: 20px;
+  }
+  .main .title .inst p {
+    width: 100px;
+  }
+  iframe {
+    display: block;
+    width: 300px;
+    height: 260px;
+    margin: 0 auto;
+  }
+}/*# sourceMappingURL=style.css.map */

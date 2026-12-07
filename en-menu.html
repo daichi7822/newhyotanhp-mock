@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シュバル・ドゥ・ヒョータン menu</title>
+  <link rel="icon" href="./img/favicon.png" type="image/png">
+  <!-- jqueryの読み込み -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/main.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/BgSwitcher.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- css -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/footer.css">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <div class="wrapper menu-wrapper"> 
+    <div class="wrapper-img menu-img"></div>
+    <section class="header">
+      <div class="nav-var">
+        <a href="https://www.tablecheck.com/shops/cdhyotan-tokyo/reserve"><img src="./img/reserv_logo.png" class="logo"></a>
+        <button type="button" class="js-btn btn" id="btn">
+          <span class="btn-line"></span>
+        </button>
+        <a class="en" href="menu.html">日本語</a>
+      </div>
+      <nav class="navigation">
+        <ul>
+          <li><a href="./en-index.html">home</a></li>
+          <li><a href="./en-concept.html">concept</a></li>
+          <li><a href="./en-about.html">artisan</a></li>
+          <li><a href="./en-chef.html">chef</a></li>
+          <li><a href="./en-menu.html">menu</a></li>
+          <li><a href="./en-info.html">info</a></li>
+        </ul>
+      </nav>
+    </section>
+    
+    <section class="main left">
+      <p>cours menu</p>
+      <p>LUNCH<br>
+      11:45 Door Opan<br>
+      12:00 Start</p>
+      <p>いすみの七十二候<br>
+      Isumi's Microseasons</p>
+      <p>15,000yen<br>
+      (16,500yen tax inc.)</p>
+      <p>cours menu</p>
+      <p>DINNER<br>
+      17:45 Door Open<br>
+      18:00 or 19:30 Start</p>
+      <p>いすみの七十二候<br>
+      Isumi's Microseasons</p>
+      <p>15,000yen<br>
+      (16,500yen tax inc.)</p>
+      <div class="min">
+       <p>Notice Regarding Reservations:</p>
+       <p>
+        * Cooking will begin at the exact time detailed on your reservation, so please come with plenty of time to spare. The restaurant is open from 11:45 for lunch, and 17:45 for dinner.
+        * Dinner reservations are at 18:00 and 19:30, but dinner is not rotating, so guests with reservations at 18:00 can enjoy their meals past 19:30.
+	      •	In general, reservations for two people or less are given counter seating.
+       </p>
+       <p>
+        ＜Cancellation Policy＞<br>
+        On-the-day cancellation: 100% of the course fee.
+        Day-before cancellation: 50% of the course fee
+        Please be sure to contact us in advance regarding any changes to your reservation; the cancellation policy may be applied in the event that the number of guests changes on the day of a reservation. 
+       </p>
+       <p>
+        ▶ Reservations are accepted one month in advance, and same-day reservations can be made by phone.<br>
+        ▶ Please contact us if you are running late; reservations may be cancelled if we hear nothing from a customer thirty minutes after the start of their reservation time. <br>
+        ▶︎ Please contact us directly when making reservations for five or more people. <br>
+        ▶︎ Any children must be at least twelve years of age.
+        ▶︎ Please let us know of any food allergies in advance. We may be unable to accommodate menu changes at the time of your visit. 
+       </p>
+       <p>
+        * Please contact us via phone regarding any reservation changes or cancellations. <br>
+        * Please be sure to include a valid phone number and email address; reservations may be cancelled if these details are left incomplete or are incorrect. <br>
+        * Please be aware that we may be unable to accept future reservations from customers who fail to attend a dinner reservation without any contact.
+       </p>
+      </div>
+    </section>
+    
+    <section class="footer">
+      <p>Copyright (C) Cheval de Hyotan ALL rights reserved.</p>
+      <div class="icons">
+        <a href="https://www.facebook.com/ChevalDeHyotan/"><img src="./img/icon_1.png" alt=""></a>
+        <a href="https://www.instagram.com/cheval_de_hyotan/?next=%2F"><img src="./img/icon_2.png" alt=""></a>
+      </div>
+    </section>
+  </div>
+</html>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>

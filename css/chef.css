@@ -1,0 +1,9 @@
+.wrapper-img {
+  background-image: url(../img/2209_new_hyotan_web_chef_sp.jpg);
+}
+
+@media screen and (min-width: 800px) {
+  .wrapper-img {
+    background-image: url(../img/2209_new_hyotan_web_chef_pc.jpg);
+  }
+}/*# sourceMappingURL=chef.css.map */

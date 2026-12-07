@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シュバル・ドゥ・ヒョータン artisan</title>
+  <link rel="icon" href="./img/favicon.png" type="image/png">
+  <!-- jqueryの読み込み -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/main.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <script>
+    var versioningNum = new Date().getTime()
+    var jsURL = './js/BgSwitcher.js?ver=' + versioningNum
+    document.write('<script type="text/javascript" src="' + jsURL + '"><\/script>');
+  </script>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- css -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/footer.css">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <div class="wrapper about-wrapper"> 
+    <div class="wrapper-img about-img"></div>
+    <section class="header">
+      <div class="nav-var">
+        <a href="https://www.tablecheck.com/shops/cdhyotan-tokyo/reserve"><img src="./img/reserv_logo.png" class="logo"></a>
+        <button type="button" class="js-btn btn" id="btn">
+          <span class="btn-line"></span>
+        </button>
+      </div>
+      <nav class="navigation">
+        <ul>
+          <li><a href="./index.html">home</a></li>
+          <li><a href="./concept.html">concept</a></li>
+          <li><a href="./about.html">artisan</a></li>
+          <li><a href="./chef.html">chef</a></li>
+          <li><a href="./menu.html">menu</a></li>
+          <li><a href="./info.html">info</a></li>
+        </ul>
+      </nav>
+    </section>
+    
+    <section class="main left">
+    <p>artisan</p>
+    <p>farmあき<br>
+    自然栽培（無農薬・無化学肥料）の西洋野菜<br>
+    <a href="https://instagram.com/farmerakikoaoki?igshid=YmMyMTA2M2Y=">https://instagram.com/farmerakikoaoki?igshid=YmMyMTA2M2Y=</a></p>
+    <p>高秀農場<br>
+    循環型酪農によるチーズ<br>
+    <a href="https://www.takahide-dairyfarm.com/">https://www.takahide-dairyfarm.com/</a></p>
+    <p>farmyardいしの<br>
+    トマト<br>
+    <a href="https://isumifarmers.info/archives/527">https://isumifarmers.info/archives/527</a></p>
+    <p>拓永丸<br>
+    船上活〆にこだわった魚、マダコ、イセエビ<br>
+    <a href="https://www.facebook.com/ryoshikobo">https://www.facebook.ryoshikobo</a></p>
+    <p>木戸泉<br>
+    日本酒<br>
+    <a href="https://www.kidoizumi.jp/">https://www.kidoizumi.jp/</a></p>
+    <p>棚原さん<br>
+    黄斑鶏、卵、自然栽培野菜<br>
+   </p>
+    <p>つるかめ農園<br>
+    自然栽培米<br>
+    <a href="https://www.farm-share-life.net/">https://www.farm-share-life.net/</a></p>
+    <p>R工房<br>
+    昔苺、自然栽培（無農薬・無化学肥料）の小麦、米など<br>
+    <a href="https://www.facebook.com/Rkoubou/">https://www.facebook.com/Rkoubou/</a></p>
+    <p>丸大水産<br>
+    洞窟いけすの天然イセエビ、天然地ハマグリ<br>
+    <a href="https://instagram.com/marudaitan?igshid=YmMyMTA2M2Y=">https://instagram.com/marudaitan?igshid=YmMyMTA2M2Y=</a></p>
+    <p>ハントプラス<br>
+    ジビエ<br>
+    <a href="https://www.hunt-plus.com/">https://www.hunt-plus.com/</a></p>
+    <p>ちばジビエの森<br>
+    ジビエ<br>
+    <a href="https://note.com/gibiernomori">https://note.com/gibiernomori</a></p>
+    <p>五平山農園<br>
+    ブルーベリー、無花果</p>
+    <p>チーズ工房<br>
+    IKAGAWAジャージー牛乳チーズ<br>
+    <a href="https://www.cheese-ikagawafarm.com/cheese/">https://www.cheese-ikagawafarm.com/cheese/</a></p>
+    <p>neame<br>
+    エディブルフラワー、ハーブ<br>
+    <a href="https://www.naeme.jp/">https://www.naeme.jp/</a></p>
+    <p>amabessa&co<br>
+    オーガニックドライフルーツ、ナッツ<br>
+    <a href="http://ambessa.jp/">http://ambessa.jp/</a></p>
+    <p>pigeonfarm<br>
+    鳩<br>
+    <a href="https://pigeonfarm.shop-pro.jp/">https://pigeonfarm.shop-pro.jp/</a></p>
+    <p>株式会社惣左衛門<br>
+    柏幻霜ポーク、生ハム<br>
+    <a href="https://sozaemon.shop-pro.jp/">https://sozaemon.shop-pro.jp/</a></p>
+    <p>大多喜麦酒<br>
+    ビール<br>
+    <a href="https://otaki-brewery.jp/">https://otaki-brewery.jp/</a></p>
+    <p>MITOSAYA<br>
+    自然由来の蒸留酒、加工品<br>
+    <a href="https://mitosaya.com/">https://mitosaya.com/</a></p>
+    </section>
+    
+    <section class="footer">
+      <p>Copyright (C) Cheval de Hyotan ALL rights reserved.</p>
+      <div class="icons">
+        <a href="https://www.facebook.com/ChevalDeHyotan/"><img src="./img/icon_1.png" alt=""></a>
+        <a href="https://www.instagram.com/cheval_de_hyotan/?next=%2F"><img src="./img/icon_2.png" alt=""></a>
+      </div>
+    </section>
+  </div>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
+</html>

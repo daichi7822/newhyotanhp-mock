@@ -1,0 +1,9 @@
+.wrapper-img {
+  background-image: url(../img/2209_new_hyotan_web_concept01_sp.jpg);
+}
+
+@media screen and (min-width: 800px) {
+  .wrapper-img {
+    background-image: url(../img/2209_new_hyotan_web_concept01_pc.jpg);
+  }
+}/*# sourceMappingURL=concept.css.map */
